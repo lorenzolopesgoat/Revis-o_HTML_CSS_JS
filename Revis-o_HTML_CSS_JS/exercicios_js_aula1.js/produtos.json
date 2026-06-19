@@ -1,38 +1,38 @@
 [
   {
     "id": 1,
-    "nome": "Notebook Eco Pro 15\"",
-    "preco": 2899.90,
+    "nome": "MacBook Neo 13 Polegadas",
+    "preco": 5433.99,
     "categoria": "Notebooks",
-    "imagem": "https://picsum.photos/id/201/300/180",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_896859-MLA107400145922_032026-F.webp",
     "estoque": 15,
     "descricao": "Notebook sustentável com materiais reciclados."
   },
   {
     "id": 2,
-    "nome": "Mouse Sem Fio Ergonômico",
-    "preco": 89.90,
+    "nome": "Mouse sem fio de alto desempenho com feedback tátil-Logitech",
+    "preco": 159.90,
     "categoria": "Acessórios",
-    "imagem": "https://picsum.photos/id/160/300/180",
+    "imagem": "https://resource.logitech.com/w_544,h_544,ar_1,c_fill,q_auto,f_auto,dpr_2.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4/gallery/mx-master-4-graphite-lifestyle-gallery-3-new.png",
     "estoque": 50,
     "descricao": "Mouse confortável com bateria de longa duração."
   },
   {
     "id": 3,
-    "nome": "Teclado Mecânico RGB",
-    "preco": 249.90,
+    "nome": "Teclado Mecânico RGB 75% 82 Teclas ABNT2- Tri-Mode",
+    "preco": 349.90,
     "categoria": "Acessórios",
-    "imagem": "https://picsum.photos/id/180/300/180",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_629620-MLA111769124503_052026-F.webp",
     "estoque": 30,
     "descricao": "Teclado com iluminação RGB personalizável."
   },
   {
     "id": 4,
     "nome": "Kit Solar Power Bank",
-    "preco": 129.90,
+    "preco": 151.90,
     "categoria": "Sustentáveis",
-    "imagem": "https://picsum.photos/id/251/300/180",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_680576-MLB92699144381_092025-F.webp",
     "estoque": 25,
-    "descricao": "Power bank carregado por energia solar ODS 12."
+    "descricao": "Power bank carregado por energia solar - ODS 12."
   }
 ]
